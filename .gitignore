@@ -6,3 +6,10 @@ __pycache__/
 
 .DS_Store
 .python-version
+
+# Data, model artifacts & Jupyter checkpoints
+data/
+artifacts/
+.ipynb_checkpoints/
+.kaggle/
+*.sqlite
